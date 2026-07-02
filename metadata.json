@@ -1,0 +1,6 @@
+{
+  "name": "HomeworkHelper",
+  "description": "A multilingual AI tutor for South African school learners, supporting local languages and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
